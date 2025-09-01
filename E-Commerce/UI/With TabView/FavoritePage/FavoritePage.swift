@@ -35,44 +35,46 @@ struct FavoritePage: View{
                 }
             }.scrollIndicators(.hidden)
                 .navigationTitle("My Order")
-                .navigationBarTitleDisplayMode(.inline)                
+                .navigationBarTitleDisplayMode(.inline)
+            
                 Divider()
             
             ScrollView{
                 HStack{
-                    ProductCard(productImage: "bag", productTitle: "The Mirac Jiz", productSaler: "Lisa Robber", productPrice: "$195.00")
+                    CardFavoriteTab(productImage: "bag", productTitle: "The Mirac Jiz", productSaler: "Lisa Robber", productPrice: "$195.00")
                     Spacer(minLength: 20)
-                    ProductCard(productImage: "bag3", productTitle: "The Mirac Jiz", productSaler: "Lisa Robber", productPrice: "$195.00")
+                    CardFavoriteTab(productImage: "bag3", productTitle: "The Mirac Jiz", productSaler: "Lisa Robber", productPrice: "$195.00")
                 }
                 HStack{
-                    ProductCard(productImage: "bag4", productTitle: "The Mirac Jiz", productSaler: "Lisa Robber", productPrice: "$195.00")
+                    CardFavoriteTab(productImage: "bag4", productTitle: "The Mirac Jiz", productSaler: "Lisa Robber", productPrice: "$195.00")
                     Spacer(minLength: 20)
-                    ProductCard(productImage: "bagboy1", productTitle: "The Mirac Jiz", productSaler: "Lisa Robber", productPrice: "$195.00")
+                    CardFavoriteTab(productImage: "bagboy1", productTitle: "The Mirac Jiz", productSaler: "Lisa Robber", productPrice: "$195.00")
                 }
                 HStack{
-                    ProductCard(productImage: "nike2", productTitle: "The Mirac Jiz", productSaler: "Lisa Robber", productPrice: "$195.00")
+                    CardFavoriteTab(productImage: "nike2", productTitle: "The Mirac Jiz", productSaler: "Lisa Robber", productPrice: "$195.00")
                     Spacer(minLength: 20)
-                    ProductCard(productImage: "Dior", productTitle: "The Mirac Jiz", productSaler: "Lisa Robber", productPrice: "$195.00")
+                    CardFavoriteTab(productImage: "Dior", productTitle: "The Mirac Jiz", productSaler: "Lisa Robber", productPrice: "$195.00")
                 }
                 HStack{
-                    ProductCard(productImage: "nike3", productTitle: "The Mirac Jiz", productSaler: "Lisa Robber", productPrice: "$195.00")
+                    CardFavoriteTab(productImage: "nike3", productTitle: "The Mirac Jiz", productSaler: "Lisa Robber", productPrice: "$195.00")
                     Spacer(minLength: 20)
-                    ProductCard(productImage: "promotion", productTitle: "The Mirac Jiz", productSaler: "Lisa Robber", productPrice: "$195.00")
+                    CardFavoriteTab(productImage: "promotion", productTitle: "The Mirac Jiz", productSaler: "Lisa Robber", productPrice: "$195.00")
                 }
                 HStack{
-                    ProductCard(productImage: "shootnike", productTitle: "The Mirac Jiz", productSaler: "Lisa Robber", productPrice: "$195.00")
+                    CardFavoriteTab(productImage: "shootnike", productTitle: "The Mirac Jiz", productSaler: "Lisa Robber", productPrice: "$195.00")
                     Spacer(minLength: 20)
-                    ProductCard(productImage: "watch", productTitle: "The Mirac Jiz", productSaler: "Lisa Robber", productPrice: "$195.00")
+                    CardFavoriteTab(productImage: "watch", productTitle: "The Mirac Jiz", productSaler: "Lisa Robber", productPrice: "$195.00")
                 }
                 HStack{
-                    ProductCard(productImage: "watchTissot", productTitle: "The Mirac Jiz", productSaler: "Lisa Robber", productPrice: "$195.00")
+                    CardFavoriteTab(productImage: "watchTissot", productTitle: "The Mirac Jiz", productSaler: "Lisa Robber", productPrice: "$195.00")
                     Spacer(minLength: 20)
-                    ProductCard(productImage: "watchWoman", productTitle: "The Mirac Jiz", productSaler: "Lisa Robber", productPrice: "$195.00")
+                    CardFavoriteTab(productImage: "watchWoman", productTitle: "The Mirac Jiz", productSaler: "Lisa Robber", productPrice: "$195.00")
                 }
             }.scrollIndicators(.hidden)
         }.padding(.horizontal, 20)
     }
 }
+
 
 #Preview {
     FavoritePage()

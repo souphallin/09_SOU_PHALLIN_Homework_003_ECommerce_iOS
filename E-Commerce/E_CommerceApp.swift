@@ -9,16 +9,10 @@ import SwiftUI
 
 @main
 struct E_CommerceApp: App {
-    @AppStorage("isLoggedIn") var isLoggedIn: Bool = false
     var body: some Scene {
         WindowGroup {
-            if isLoggedIn {
-                NavigationStack{
-                    HomePage()
-                }
-            }else{
-                LandingPage()
-            }
+            LandingPage()
+//            MainPage()
         }
     }
 }

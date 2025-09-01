@@ -83,57 +83,6 @@ struct HomePage: View{
 }
 
 
-struct CategoryTabView: View {
-    var body: some View {
-        ScrollView{
-            CardCategory(image: "bagmodel", title: "New Arriavals", productQTY: "205 Products")
-            CardCategory(image: "jean", title: "Closthes", productQTY: "205 Products")
-            CardCategory(image: "tshirt2", title: "Closthes", productQTY: "205 Products")
-            CardCategory(image: "zara", title: "Closthes", productQTY: "205 Products")
-            CardCategory(image: "zara1", title: "Closthes", productQTY: "205 Products")
-            CardCategory(image: "zarabag", title: "Closthes", productQTY: "205 Products")
-        }.scrollIndicators(.hidden)
-    }
-}
-
-struct CardCategory: View {
-    var image: String
-    var title: String
-    var productQTY: String
-    @State private var isImage = 0
-    var body: some View {
-        ZStack{
-            Image(image)
-                .resizable()
-                .scaledToFill()
-                .frame(width: .infinity, height: 160)
-                .clipped()
-                .cornerRadius(20)
-            
-            if isImage == 0{
-                VStack(alignment: .leading){
-                    Text(title)
-                        .font(.system(size: 20, weight: .bold))
-                    Text(productQTY)
-                }
-            }else if isImage == (isImage/2 != 0 ? 1 : 0){
-                VStack(alignment: .trailing){
-                    Text(title)
-                        .font(.system(size: 20, weight: .bold))
-                    Text(productQTY)
-                }
-            }
-            
-//            VStack(alignment: isImage == 0 ? .leading : .trailing, spacing: 10){
-//                Text(title)
-//                    .font(.system(size: 20, weight: .bold))
-//                Text(productQTY)
-//            }
-        }
-    }
-}
-
-
 #Preview {
     HomePage()
 }
